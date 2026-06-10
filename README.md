@@ -1,1 +1,1 @@
-# -keshavsoniii001-man
+Please note that my GitHub profile is currently undergoing active updates. My core academic engineering projects, logic simulations, and coursework code have historically been maintained in private institutional repositories to comply with academic integrity policies. I am currently refactoring and open-sourcing my personal codebase over the next few days. I am highly enthusiastic about the Associate Software Engineer role at Heizen and would be happy to walk through my local code or technical logic during an interview.
